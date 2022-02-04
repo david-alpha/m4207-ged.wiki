@@ -2,7 +2,7 @@
 
 La syntaxe d'un controller est Première lettre en majuscule suivi du mot Controller : exemple AdminController ou SecurityController
 
-Afin de créer un controller, il faut se placer à la racine du projet et taper la commande :**symfony console make:controller**
+Afin de créer un controller, il faut se placer à la racine du projet et taper la commande : **symfony console make:controller**
 
 Cette action va créer 
 1. un fichier dans /src/controller
