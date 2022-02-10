@@ -12,3 +12,5 @@ Request $request
 
 Pour créer une session :: $session = new Session();
 
+Pour attribuer une variable à une variable de session :: $session->set('nameUser', $user->getNom()); où nameUser est le nom de la variable de session et $user->getNom() est la variable à stocker.
+
