@@ -19,13 +19,21 @@ Pour récupérer une variable de session :: $session->get('nameUser');
 Pour annuler une session dans la fonction /logout : 
 
 > #[Route('/logout', name: 'logout')]
+
 >     public function logout(Request $request): Response
+
 >     {
+
 > 		//on détruit toute trace de la session
+
 > 		$session = $request->getSession();
+
 > 		$session->clear();
+
 > 		//on redirige vers le login
+
 >         return $this->redirectToRoute('login');
+
 >     }
 
 
